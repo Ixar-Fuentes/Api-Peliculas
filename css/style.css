@@ -1,0 +1,35 @@
+:root{
+  --radius: 14px;
+}
+
+body{
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 50% -10%, rgba(255, 193, 7, .08), transparent 60%),
+    radial-gradient(900px 400px at 100% 10%, rgba(255, 255, 255, .04), transparent 60%),
+    #0f0f10;
+  color: #e9ecef;
+}
+
+.card-elev{
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: var(--radius);
+  box-shadow:
+    0 10px 25px rgba(0,0,0,.35),
+    inset 0 1px 0 rgba(255,255,255,.04);
+  background: rgba(22,22,24,.7);
+  backdrop-filter: blur(6px);
+}
+
+.object-fit-cover{
+  object-fit: cover;
+  max-height: 420px;
+  border-radius: calc(var(--radius) - 6px);
+}
+
+header p{ opacity: .8; }
+footer{ opacity: .75; }
+
+.text-bg-warning-subtle{
+  color: #664d03 !important;
+}
